@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+
+#button{
+    @apply text-[#2D2D39] text-9xl; 
+}
